@@ -1,3 +1,5 @@
 spring:
   application:
     name: apigateway
+server:
+  port: 8090
